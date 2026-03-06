@@ -1,0 +1,9 @@
+echo "backend/.env
+backend/venv/
+backend/__pycache__/
+backend/ai/__pycache__/
+backend/routers/__pycache__/
+frontend/node_modules/
+frontend/dist/
+*.pyc
+.DS_Store" > .gitignore
